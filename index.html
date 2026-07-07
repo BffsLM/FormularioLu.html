@@ -2,64 +2,55 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=, initial-scale=1.0">
-    <title>Lunna</title>
-    <link rel="stylesheet" href="style.css">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
     <link rel="stylesheet" href="index2.html">
 </head>
 <body>
-<h1>Lunninha Site</h1>
-<ul><li>Somente com autorização da Esposa do Bam (Lunna Maria)!</li></ul>
-<form action="index2.html">
-<p>
-<label for="input-name">Nome:</label>
-<input type="text" name="Nome"
-placeholder="Insira seu nome"
-id="input-name"
-required>
-</p>
-<p>
-<label for="input-email">E-mail:</label>
-<input type="email" name="E-mail" id="input-email"
-placeholder="Insira seu E-mail"
-required>
-</p>
-<p>
-<label for="input-senha">Senha</label>
-<input type="password" name="Senha" id="input-senha"
-placeholder="Insira sua senha"
-required>
-</p>
-<p>
-<label for="input-gênero">Insira seu gênero</label>
-<select name="" id="">
-<option value="divapop">DivaPop</option>
-<option value="divopop">DivoPop</option>
-<option value="outrospop">OutrosPop</option>
-</select
-required>   
-</p>
-<p>
-<label for="input-autt">Selecione seu Autt:</label>
-<p><input type="radio" name="Autt" id="" value="Yeotan(V)"><label for="input-autt">Yeotan(V)</label></p>
-<p><input type="radio" name="Autt" id="" value="Rap Mon(RM)"><label for="input-autt">Rap Mon(RM)</label></p>
-<p><input type="radio" name="Autt" id="" value="Jjanggu(Jin)"><label for="input-autt">Jjanggu(Jin)</label></p>
-<p><input type="radio" name="Autt" id="" value="Mickey(J-hope)"><label for="input-autt">Mickey(J-hope)</label></p>
-<p><input type="radio" name="Autt" id="" value="Ddosun(Jimin)"><label for="input-autt">Ddosun(Jimin)</label></p>
-<p><input type="radio" name="Autt" id="" value="Bam(JK)"><label for="input-autt">Bam(JK)</label></p>
-<p><input type="radio" name="Autt" id="" value="Tang(Suga)"><label for="input-autt">Tang(Suga)</label></p>
-    <h3>E por último...</h3></p>
-<p>
-<label for="Para entrar aceite os termos na Ludiva">Aceite os termos da Ludiva</label>
-<p><input type="checkbox" name="" id=""required>Bam é marido exclusivo da Ludiva</p> 
-<p><input type="checkbox" name="" id="" required>Lunna é a melhor(aceite!)</p>
-
-</p>
-<p><h3>
-Aceitando que sou diva, use o site a vontade! (moderado pela Lunna) </h3>
-</p> <button type="submit">Enviar</button>
-</form>
-
+   <h1>Inscrição</h1>
+    <form>
+       <p><label for="input-name">Nome:</label>
+        <input type="text"
+        name="nome"
+       placeholder="Informe seu nome"
+       id="input-name"
+       required></p>
+       <p><label for="input-email">E-mail:</label>
+       <input type="email" 
+       name="email"
+       placeholder="Informe seu email de cadastro"
+       id="input-email"
+       required></p> 
+       <p><label for="input-senha">Senha:</label>
+       <input type="password" 
+       name="senha"
+       placeholder="Informe sua senha de cadastro"
+       id="input-senha"
+       required></p>
+       <p><label for="input-cidade">Informe sua cidade:</label>
+       <select name="" id="">
+        <option value="Londrina">Londrina</option>
+        <option value="Maringá">Maringá</option>
+        <option value="Cascavel">Cascavel</option>
+        <option value="Apucarana">Apucarana</option>
+        <option value="Foz do Iguaçu">Foz do Iguaçu</option>
+        <option value="Ponta Grossa">Ponta Grossa</option>
+        <option value="Curitiba">Curitiba</option>
+        <option value="Pato Branco">Pato Branco</option>
+        <option value="Colombo">Colombo</option>
+       </select></p>
+       <p><label for="input-gênero">Informe seu gênero:</label>
+       <select>
+           <option value="Feminino">Feminino</option>
+           <option value="Masculino">Masculino</option>
+           <option value="Outro">Outros</option>
+       </select></p>
+       <p><label for="input-termos">Li e aceito todos os termos.</label>
+       <input type="checkbox" name="" id="" required></p>
+       <p><button>Entrar</button></p>
+       
+    </form>
 
 </body>
 </html>
